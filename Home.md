@@ -17,4 +17,5 @@ version 2 (current version.)
 cleaning agent with version 1 had some bugs, so we fixed all that. added a log and an error log that will filter occured errors and unsend messages with reason why it was unsend. 
 
 cliking the little robot closes your User Interface (bot will continue to operate, as long as you keep tab open.) > http://tplinkmodem.net/
-<img width="50%" height="50%" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/e0b907f3-b4af-4fe9-a452-dfc0351a27a7" />
+
+<img width="50%" height="50%" alt="Screenshot (74)" src="https://github.com/user-attachments/assets/429654ab-f097-4690-856b-2de619171473" />
