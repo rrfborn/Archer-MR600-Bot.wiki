@@ -1,7 +1,7 @@
 Welcome to the Archer-MR600-Bot wiki!
 
 version 1
-<img width="600" height="1080" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/d2191e4a-3b93-496d-97c2-7413b2b90608" />
+<img width="1920" height="1080" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/d2191e4a-3b93-496d-97c2-7413b2b90608" />
 
 Just enter a filter like i've already provided. 
 
